@@ -1,0 +1,40 @@
+.color-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-picker--disabled {
+  opacity: 0.5;
+}
+
+.color-picker__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.color-picker__input {
+  width: 45px;
+  height: 40px;
+  padding: 2px;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.color-picker__input:hover:not(:disabled) {
+  border-color: #3b82f6;
+}
+
+.color-picker__input:disabled {
+  cursor: not-allowed;
+}
+
+.color-picker__value {
+  font-size: 12px;
+  font-family: monospace;
+  color: #6b7280;
+  text-transform: uppercase;
+}

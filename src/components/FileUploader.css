@@ -1,0 +1,40 @@
+.file-uploader__input {
+  display: none;
+}
+
+.file-uploader__button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.file-uploader__button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.file-uploader__button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.file-uploader__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
